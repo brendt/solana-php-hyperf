@@ -35,7 +35,6 @@
         "hyperf/framework": "^2.2",
         "hyperf/guzzle": "^2.2",
         "hyperf/utils": "^2.2",
-        "paragonie/sodium_compat": "^1.17",
         "tuupola/base58": "^2.1"
     },
     "require-dev": {
